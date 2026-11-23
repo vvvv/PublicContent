@@ -347,7 +347,7 @@
       <Lib nuget="VL.Captury"/>
       <Lib nuget="VL.DollarsMoCap"/>
       <Lib nuget="VL.Mediapipe"/>
-      <Lib nuget="VL.Polynesia"/>
+      <Lib nuget="VL.MOVIN"/>
   </Category>
   <Category title="Physical Computing">
     <Lib nuget="VL.Devices.Phidgets"/>
