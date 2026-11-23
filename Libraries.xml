@@ -84,7 +84,9 @@
       <Lib nuget="VL.PolyTools"/>
       <Lib nuget="VL.Fresnel"/>
       <Lib nuget="VL.Nvidia.PathTracing"/>
-      <Lib nuget="VL.Nvidia.Streamline"/>      
+      <Lib nuget="VL.Nvidia.Streamline"/>
+      <Lib nuget="VL.Polynesia"/>
+      <Lib nuget="VL.Polynesia.Stride"/>
     </Category>
     <Category title="Geometry">
       <Lib nuget="VL.Rhino.3dm">
@@ -130,7 +132,11 @@
     <Lib nuget="VL.Audio.VST"/>
     <Lib nuget="VL.Audio.GPL"/>
     <Lib nuget="VL.Audio.LTC"/>
+    <Lib nuget="VL.Audio.BTrack"/>
+    <Lib nuget="VL.Audio.BeatNet"/>
+    <Lib nuget="VL.Audio.BeatTracking"/>
     <Lib nuget="VL.GameAudioPlayer"/>
+    <Lib nuget="VL.Qt.Audio"/>
     <Lib nuget="VL.SCSynth"/>
     <Lib nuget="VL.Audio.Analysis">
       <Link title="Sponsor!" link="https://ko-fi.com/aristidesgarcia"/>
@@ -341,6 +347,7 @@
       <Lib nuget="VL.Captury"/>
       <Lib nuget="VL.DollarsMoCap"/>
       <Lib nuget="VL.Mediapipe"/>
+      <Lib nuget="VL.Polynesia"/>
   </Category>
   <Category title="Physical Computing">
     <Lib nuget="VL.Devices.Phidgets"/>
@@ -381,6 +388,9 @@
     <Lib nuget="VL.Elementa.Editor"/>
     <Lib nuget="VL.IO.RCP"/>
     <Lib nuget="VL.Yoga"/>
+    <Lib nuget="VL.Qt"/>
+    <Lib nuget="VL.Qt.Stride"/>
+    <Lib nuget="VL.Qt.Audio"/>
   </Category>
   <Category title="Video">
     <Category title="Playback &amp; Video Input">
