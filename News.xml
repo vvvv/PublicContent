@@ -1,16 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <News>
+	<Item postedOn="25.11.26" link="https://youtube.com/live/onLMADROe7o" mediaType="video" thumbnail="">
+		<Title>vvvvTv S03E04: Introduction to Rive Engine</Title>
+	</Item>
 	<Item postedOn="24.11.26" link="https://vvvv.org/blog/2026/introducing-rive-interactive-vector-graphics-ui/" mediaType="text" thumbnail="">
 		<Title>Introducing: Rive - Interactive Vector Graphics & UI</Title>
 	</Item>
 	<Item postedOn="23.11.26" link="https://vvvv.org/blog/2026/introducing-support-for-markerless-motion-capture-by-movin/" mediaType="text" thumbnail="">
 		<Title>Introducing: Support for Markerless Motion Capture by MOVIN</Title>
-	</Item>
-	<Item postedOn="18.11.26" link="https://www.youtube.com/live/af_2P9gVbSE" mediaType="video" thumbnail="">
-		<Title>vvvvTv S03E03: Introduction to Bindings</Title>
-	</Item>
-	<Item postedOn="18.11.26" link="https://www.youtube.com/live/o15sx0Tso10" mediaType="video" thumbnail="">
-		<Title>vvvvTv S03E02: Introduction to Presets</Title>
 	</Item>
 	<Item postedOn="13.11.26" link="https://vvvv.org/blog/2026/vvvvhat-happened-in-october-2026/" mediaType="text" thumbnail="">
 		<Title>vvvvhat happened in October</Title>
