@@ -98,6 +98,7 @@
       <Lib nuget="VL.CEF.Stride"/>
       <Lib nuget="VL.Stride.Text3d"/>
       <Lib nuget="VL.BMFont"/>
+      <Lib nuget="VL.Rive"/>
     </Category>
     <Category title="Virtual Reality">
       <Lib nuget="VL.Stride.OpenXRExtensions"/>
