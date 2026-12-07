@@ -62,3 +62,5 @@
 2026.8.1
   VL.HelpAssets=1.0.2
 2026.8.2-*
+2027.9.*-*
+  VL.Fuse<=1.0.3-beta08 broken
