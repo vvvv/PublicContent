@@ -52,3 +52,5 @@
   VL.Audio>=1.9.21
   VL.Audio.UI>=1.9.21
   VL.Audio.VST>=0.1.9-alpha
+2027.9.*-*
+  VL.Fuse<=1.0.3-beta08 broken
