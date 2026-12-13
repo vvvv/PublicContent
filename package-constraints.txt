@@ -68,6 +68,7 @@
   VL.Nvidia.CUDA<=0.2.3 broken
   VL.OpenEXR<=1.0.1 broken
   VL.Stride.Text3d<=1.0.2 broken
+  VL.3D.Curve<=0.1.4 broken
   VL.AdvancedGlassWindow<=1.0.0 broken
   VL.CEF.Stride<=0.8.3 broken
   VL.Devices.DeckLink<=0.0.7-pre broken
