@@ -59,5 +59,6 @@
   VL.Audio>=1.9.21
   VL.Audio.UI>=1.9.21
   VL.Audio.VST>=0.1.9-alpha
-2026.8.1-*
+2026.8.1
   VL.HelpAssets=1.0.2
+2026.8.2-*
