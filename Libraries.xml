@@ -433,10 +433,8 @@
       <Link title="Chat" link="https://matrix.to/#/#VL.StandardLibs:matrix.org"/>
     </Lib>
     <Lib nuget="VL.Geo"/>
-  </Category>
-  <Category title="AsPackOnly">
-    <Lib nuget="VL.HDE"/>
-    <Lib nuget="VL.Stride.HDE"/>
+    <Lib nuget="VL.HDE" extension="false"/>
+    <Lib nuget="VL.Stride.HDE" extension="false"/>
   </Category>
   <Category title="Hidden">
     <Lib nuget="VL.AnnaTest"/>
