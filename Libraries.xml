@@ -434,6 +434,10 @@
     </Lib>
     <Lib nuget="VL.Geo"/>
   </Category>
+  <Category title="AsPackOnly">
+    <Lib nuget="VL.HDE"/>
+    <Lib nuget="VL.Stride.HDE"/>
+  </Category>
   <Category title="Hidden">
     <Lib nuget="VL.AnnaTest"/>
     <Lib nuget="GithubPackageTest"/>
