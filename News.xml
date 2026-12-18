@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <News>
-	<Item postedOn="08.12.26" link="https://vvvv.org/blog/2026/vvvv-gamma-8.0-release/" mediaType="text" thumbnail="">
-		<Title>vvvv gamma 8.0 is out!</Title>
+	<Item postedOn="18.12.26" link="https://thegraybook.vvvv.org/changelog/8.x.html#vvvv-gamma-81" mediaType="text" thumbnail="">
+		<Title>vvvv gamma 8.1 is out!</Title>
+	</Item>
+	<Item postedOn="18.12.26" link="https://youtu.be/2BJrkuutkDI" mediaType="video" thumbnail="">
+		<Title>New Tutorial: Solar System</Title>
 	</Item>	
 </News>
