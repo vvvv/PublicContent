@@ -441,7 +441,6 @@
     <Lib nuget="GithubPackageTest"/>
     <Lib nuget="VL.PluginTemplate"/>
     <Lib nuget="VL.NewLibrary.HDE"/>
-    <Lib nuget="VL.Preview.HDE"/>
     <Lib nuget="VL.Inspector"/>
     <Lib nuget="VL.GStreamer"/>
     <Lib nuget="PaddleOCRSharp-VL-1.5"/>
