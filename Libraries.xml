@@ -2,16 +2,14 @@
 <!DOCTYPE ROOT PUBLIC "" ""[]>
 <Libraries>
   <Category title="Featured">
-    <Lib nuget="VL.Addons"/>
-    <Lib nuget="VL.Fuse"/>
-    <Lib nuget="VL.Mapper"/>
     <Lib nuget="VL.MediaPipe"/>
     <Lib nuget="VL.Nvidia.PathTracing"/>
     <Lib nuget="VL.Interpole"/>
     <Lib nuget="VL.Automata"/>
     <Lib nuget="VL.CEF"/>
-  </Category>
-  <Category title="Extensions">
+    <Lib nuget="VL.Rive"/>
+    <Lib nuget="VL.Qt"/>
+    <Lib nuget="VL.Polynesia"/>
   </Category>
   <Category title="Bindings">
     <Lib nuget="VL.IO.Midi"/>
@@ -88,7 +86,9 @@
       <Lib nuget="VL.PolyTools"/>
       <Lib nuget="VL.Fresnel"/>
       <Lib nuget="VL.Nvidia.PathTracing"/>
-      <Lib nuget="VL.Nvidia.Streamline"/>      
+      <Lib nuget="VL.Nvidia.Streamline"/>
+      <Lib nuget="VL.Polynesia"/>
+      <Lib nuget="VL.Polynesia.Stride"/>
     </Category>
     <Category title="Geometry">
       <Lib nuget="VL.Rhino.3dm">
@@ -100,6 +100,7 @@
       <Lib nuget="VL.CEF.Stride"/>
       <Lib nuget="VL.Stride.Text3d"/>
       <Lib nuget="VL.BMFont"/>
+      <Lib nuget="VL.Rive"/>
     </Category>
     <Category title="Virtual Reality">
       <Lib nuget="VL.Stride.OpenXRExtensions"/>
@@ -135,7 +136,11 @@
     <Lib nuget="VL.Audio.GPL"/>
     <Lib nuget="VL.Audio.LTC"/>
     <Lib nuget="VL.Qt.Audio"/>
+    <Lib nuget="VL.Audio.BTrack"/>
+    <Lib nuget="VL.Audio.BeatNet"/>
+    <Lib nuget="VL.Audio.BeatTracking"/>
     <Lib nuget="VL.GameAudioPlayer"/>
+    <Lib nuget="VL.Qt.Audio"/>
     <Lib nuget="VL.SCSynth"/>
     <Lib nuget="VL.Audio.Analysis">
       <Link title="Sponsor!" link="https://ko-fi.com/aristidesgarcia"/>
@@ -346,6 +351,7 @@
       <Lib nuget="VL.Captury"/>
       <Lib nuget="VL.DollarsMoCap"/>
       <Lib nuget="VL.Mediapipe"/>
+      <Lib nuget="VL.MOVIN"/>
   </Category>
   <Category title="Physical Computing">
     <Lib nuget="VL.Devices.Phidgets"/>
@@ -387,6 +393,9 @@
     <Lib nuget="VL.IO.RCP"/>
     <Lib nuget="VL.Qt"/>
     <Lib nuget="VL.Yoga"/>
+    <Lib nuget="VL.Qt"/>
+    <Lib nuget="VL.Qt.Stride"/>
+    <Lib nuget="VL.Qt.Audio"/>
   </Category>
   <Category title="Video">
     <Category title="Playback &amp; Video Input">
@@ -428,12 +437,15 @@
       <Link title="Chat" link="https://matrix.to/#/#VL.StandardLibs:matrix.org"/>
     </Lib>
     <Lib nuget="VL.Geo"/>
+    <Lib nuget="VL.HDE" extension="false"/>
+    <Lib nuget="VL.Stride.HDE" extension="false"/>
   </Category>
   <Category title="Hidden">
+    <Lib nuget="VL.AnnaTest"/>
     <Lib nuget="GithubPackageTest"/>
     <Lib nuget="VL.PluginTemplate"/>
     <Lib nuget="VL.NewLibrary.HDE"/>
-     <Lib nuget="VL.Inspector"/>
+    <Lib nuget="VL.Inspector"/>
     <Lib nuget="VL.GStreamer"/>
     <Lib nuget="PaddleOCRSharp-VL-1.5"/>
     <Lib nuget="antokhio.Devices.LS2Lidar"/>

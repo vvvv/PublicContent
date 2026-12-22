@@ -1,15 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <News>
-	<Item postedOn="13.11.26" link="https://vvvv.org/blog/2026/vvvvhat-happened-in-october-2026/" mediaType="text" thumbnail="">
-		<Title>vvvvhat happened in October</Title>
+	<Item postedOn="22.12.26" link="https://youtube.com/live/XUdr4ULsidk" mediaType="video" thumbnail="">
+		<Title>vvvvTv S03E06: Introduction to Boygrouping</Title>
+	</Item>	
+	<Item postedOn="18.12.26" link="https://thegraybook.vvvv.org/changelog/8.x.html#vvvv-gamma-81" mediaType="text" thumbnail="">
+		<Title>vvvv gamma 8.1 is out!</Title>
 	</Item>
-	<Item postedOn="12.11.26" link="https://www.youtube.com/live/Lh1y8ezMsJM" mediaType="text" thumbnail="">
-		<Title>vvvvTv S03E01: Introduction to Public Channels</Title>
-	</Item>
-	<Item postedOn="12.11.26" link="https://thenodeinstitute.org/courses/driving-particle-systems-from-geospatial-data-in-vvvv" mediaType="text" thumbnail="">
-		<Title>Online Course: Driving Particle Systems from Geospatial Data on November 24</Title>
-	</Item>
-	<Item postedOn="30.09.26" link="https://thenodeinstitute.org/courses/advanced-texturefx-techniques-in-vvvv" mediaType="text" thumbnail="">
-		<Title>Online Course: Advanced TextureFX Techniques, December 1st and 2nd</Title>
+	<Item postedOn="18.12.26" link="https://youtu.be/2BJrkuutkDI" mediaType="video" thumbnail="">
+		<Title>New Tutorial: Solar System</Title>
 	</Item>	
 </News>
